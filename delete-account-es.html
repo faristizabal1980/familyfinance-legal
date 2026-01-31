@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Cuenta - Family Finance</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fff;
+            min-height: 100vh;
+        }
+        .logo {
+            display: block;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+        h1 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+            text-align: center;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .warning-box {
+            background-color: #ffebee;
+            border-left: 4px solid #d32f2f;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        .warning-box h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        .warning-box ul {
+            margin-left: 20px;
+            color: #555;
+        }
+        .info-box {
+            background-color: #e3f2fd;
+            border-left: 4px solid #1a73e8;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        .info-box h3 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+        }
+        input[type="email"]:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #1a73e8;
+            box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+        }
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .checkbox-group input {
+            margin-top: 4px;
+        }
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #b71c1c;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .language-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .language-switch a {
+            text-decoration: none;
+            padding: 8px 16px;
+            background-color: #1a73e8;
+            color: white;
+            border-radius: 4px;
+        }
+        .success-message {
+            display: none;
+            background-color: #e8f5e9;
+            border: 1px solid #4caf50;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .success-message h3 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #999;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-switch">
+            <a href="delete-account-en.html">English</a>
+        </div>
+
+        <img src="LogoFamilyFinance.png" alt="Family Finance Logo" class="logo">
+        <h1>Solicitud de Eliminación de Cuenta</h1>
+        <p class="subtitle">Family Finance</p>
+
+        <div class="warning-box">
+            <h3>Advertencia</h3>
+            <p>Eliminar tu cuenta es una acción <strong>permanente e irreversible</strong>. Se eliminarán:</p>
+            <ul>
+                <li>Tu perfil y datos personales</li>
+                <li>Todas tus transacciones e historial</li>
+                <li>Tus cuentas bancarias registradas</li>
+                <li>Tus presupuestos y categorías</li>
+                <li>Todos los datos asociados a tu cuenta</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3>Opción recomendada</h3>
+            <p>Puedes eliminar tu cuenta directamente desde la aplicación:</p>
+            <p><strong>Mi Perfil → Eliminar mi cuenta</strong></p>
+            <p>Este formulario es una alternativa si no puedes acceder a la app.</p>
+        </div>
+
+        <div id="formContainer">
+            <h2>Solicitar eliminación por correo</h2>
+            <p>Completa el formulario y procesaremos tu solicitud en un plazo de 30 días.</p>
+
+            <form id="deleteForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="email">Correo electrónico de tu cuenta *</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@correo.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Motivo de eliminación (opcional)</label>
+                    <textarea id="reason" name="reason" placeholder="Cuéntanos por qué deseas eliminar tu cuenta..."></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="confirm" required>
+                    <label for="confirm">Entiendo que esta acción es permanente y que todos mis datos serán eliminados de forma irreversible.</label>
+                </div>
+
+                <button type="submit">Solicitar eliminación de cuenta</button>
+            </form>
+        </div>
+
+        <div id="successMessage" class="success-message">
+            <h3>Solicitud enviada</h3>
+            <p>Hemos recibido tu solicitud de eliminación de cuenta.</p>
+            <p>Procesaremos tu solicitud y recibirás una confirmación en tu correo electrónico en un plazo máximo de 30 días.</p>
+        </div>
+
+        <a href="index.html" class="back-link">← Volver al inicio</a>
+
+        <p class="footer">
+            © 2026 Family Finance. Todos los derechos reservados.<br>
+            <a href="privacy-policy-es.html">Política de Privacidad</a>
+        </p>
+    </div>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const reason = document.getElementById('reason').value;
+
+            // Create mailto link
+            const subject = encodeURIComponent('Solicitud de eliminación de cuenta - Family Finance');
+            const body = encodeURIComponent(
+                'Solicitud de eliminación de cuenta\n\n' +
+                'Correo de la cuenta: ' + email + '\n\n' +
+                'Motivo: ' + (reason || 'No especificado') + '\n\n' +
+                'Por favor, eliminen mi cuenta y todos los datos asociados.\n\n' +
+                'Entiendo que esta acción es irreversible.'
+            );
+
+            // Open email client
+            window.location.href = 'mailto:faristizabal@gmail.com?subject=' + subject + '&body=' + body;
+
+            // Show success message
+            document.getElementById('formContainer').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        }
+    </script>
+</body>
+</html>

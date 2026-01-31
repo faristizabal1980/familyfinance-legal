@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - Family Finance</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #fff;
+            min-height: 100vh;
+        }
+        .logo {
+            display: block;
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+        }
+        h1 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+            text-align: center;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .warning-box {
+            background-color: #ffebee;
+            border-left: 4px solid #d32f2f;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        .warning-box h3 {
+            color: #d32f2f;
+            margin-bottom: 10px;
+        }
+        .warning-box ul {
+            margin-left: 20px;
+            color: #555;
+        }
+        .info-box {
+            background-color: #e3f2fd;
+            border-left: 4px solid #1a73e8;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-radius: 4px;
+        }
+        .info-box h3 {
+            color: #1a73e8;
+            margin-bottom: 10px;
+        }
+        h2 {
+            color: #333;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: #333;
+        }
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+        }
+        input[type="email"]:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #1a73e8;
+            box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.1);
+        }
+        textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        .checkbox-group input {
+            margin-top: 4px;
+        }
+        .checkbox-group label {
+            margin-bottom: 0;
+            font-weight: normal;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        button:hover {
+            background-color: #b71c1c;
+        }
+        button:disabled {
+            background-color: #ccc;
+            cursor: not-allowed;
+        }
+        .language-switch {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .language-switch a {
+            text-decoration: none;
+            padding: 8px 16px;
+            background-color: #1a73e8;
+            color: white;
+            border-radius: 4px;
+        }
+        .success-message {
+            display: none;
+            background-color: #e8f5e9;
+            border: 1px solid #4caf50;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .success-message h3 {
+            color: #2e7d32;
+            margin-bottom: 10px;
+        }
+        .back-link {
+            display: block;
+            text-align: center;
+            margin-top: 30px;
+            color: #1a73e8;
+            text-decoration: none;
+        }
+        .footer {
+            margin-top: 40px;
+            text-align: center;
+            color: #999;
+            font-size: 0.85em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-switch">
+            <a href="delete-account-es.html">Español</a>
+        </div>
+
+        <img src="LogoFamilyFinance.png" alt="Family Finance Logo" class="logo">
+        <h1>Account Deletion Request</h1>
+        <p class="subtitle">Family Finance</p>
+
+        <div class="warning-box">
+            <h3>Warning</h3>
+            <p>Deleting your account is a <strong>permanent and irreversible</strong> action. The following will be deleted:</p>
+            <ul>
+                <li>Your profile and personal data</li>
+                <li>All your transactions and history</li>
+                <li>Your registered bank accounts</li>
+                <li>Your budgets and categories</li>
+                <li>All data associated with your account</li>
+            </ul>
+        </div>
+
+        <div class="info-box">
+            <h3>Recommended option</h3>
+            <p>You can delete your account directly from the app:</p>
+            <p><strong>My Profile → Delete my account</strong></p>
+            <p>This form is an alternative if you cannot access the app.</p>
+        </div>
+
+        <div id="formContainer">
+            <h2>Request deletion by email</h2>
+            <p>Complete the form and we will process your request within 30 days.</p>
+
+            <form id="deleteForm" onsubmit="submitForm(event)">
+                <div class="form-group">
+                    <label for="email">Email address of your account *</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="reason">Reason for deletion (optional)</label>
+                    <textarea id="reason" name="reason" placeholder="Tell us why you want to delete your account..."></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="confirm" required>
+                    <label for="confirm">I understand that this action is permanent and all my data will be irreversibly deleted.</label>
+                </div>
+
+                <button type="submit">Request account deletion</button>
+            </form>
+        </div>
+
+        <div id="successMessage" class="success-message">
+            <h3>Request submitted</h3>
+            <p>We have received your account deletion request.</p>
+            <p>We will process your request and you will receive a confirmation email within a maximum of 30 days.</p>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to home</a>
+
+        <p class="footer">
+            © 2026 Family Finance. All rights reserved.<br>
+            <a href="privacy-policy-en.html">Privacy Policy</a>
+        </p>
+    </div>
+
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            const email = document.getElementById('email').value;
+            const reason = document.getElementById('reason').value;
+
+            // Create mailto link
+            const subject = encodeURIComponent('Account deletion request - Family Finance');
+            const body = encodeURIComponent(
+                'Account deletion request\n\n' +
+                'Account email: ' + email + '\n\n' +
+                'Reason: ' + (reason || 'Not specified') + '\n\n' +
+                'Please delete my account and all associated data.\n\n' +
+                'I understand that this action is irreversible.'
+            );
+
+            // Open email client
+            window.location.href = 'mailto:faristizabal@gmail.com?subject=' + subject + '&body=' + body;
+
+            // Show success message
+            document.getElementById('formContainer').style.display = 'none';
+            document.getElementById('successMessage').style.display = 'block';
+        }
+    </script>
+</body>
+</html>
